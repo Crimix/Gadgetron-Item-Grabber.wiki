@@ -1,4 +1,6 @@
 # Welcome to the Gadgetron-Item-Grabber wiki!
+On this page the two ways of integration can be seen, one depends on the having the mod in your dev environment, the other depends on nothing but you the developer setting an NBTTag on an EntityItem. The second way is less powerfull than the first, in terms of what it can achive.
+
 ## Easy usage
 The easy way of preventing the grabbers from picking up items, is to give them the ''nbt.setBoolean("PreventRemoteMovement",true);'' NBTTag, this is also what ImmersiveEngineering conveyor belts does.
 
@@ -13,7 +15,7 @@ The API makes it possible to do
 ### Using the API
 Here you will find details about using the GrabberAPI.
 
-Steps to get the mod into your dev enivorment
+Steps to get the mod into your dev environment
 1. Add this to build gradle repositories
 ```
 repositories {  
