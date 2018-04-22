@@ -1,4 +1,6 @@
 # Welcome to the Gadgetron-Item-Grabber wiki!
+## Easy usage
+The easy way of preventing the grabbers from picking up items, is to give them the ''nbt.setBoolean("PreventRemoteMovement",true);'' NBTTag, this is also what ImmersiveEngineering conveyor belts does.
 
 ## The API
 The API makes it possible to do
