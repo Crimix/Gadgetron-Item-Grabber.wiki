@@ -2,7 +2,7 @@
 On this page the two ways of integration can be seen, one depends on the having the mod in your dev environment, the other depends on nothing but you the developer setting an NBTTag on an EntityItem. The second way is less powerfull than the first, in terms of what it can achive.
 
 ## Easy usage
-The easy way of preventing the grabbers from picking up items, is to give them the `''nbt.setBoolean("PreventRemoteMovement",true);''` NBTTag, this is also what ImmersiveEngineering conveyor belts does.
+The easy way of preventing the grabbers from picking up items, is to give them the `nbt.setBoolean("PreventRemoteMovement",true);` NBTTag, this is also what ImmersiveEngineering conveyor belts does.
 
 ## The API
 The API makes it possible to do
