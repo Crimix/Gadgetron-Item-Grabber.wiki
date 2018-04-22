@@ -25,7 +25,7 @@ repositories {
   }
 }
 ```
-2. Add this to dependencies `compile "gadgetron-itemgrabber:GadgetronItemGrabber:release""`
+2. Add this to dependencies `compile "gadgetron-itemgrabber:GadgetronItemGrabber:release"`
 3. Refresh dependencies 
 
 Now you can use the GrabberAPI using its class. Remember to check if this mod is present before making a call to the API.
